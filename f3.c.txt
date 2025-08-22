@@ -1,0 +1,6 @@
+#include<stdio.h>
+int main()
+{
+printf("application _3... test_1");
+
+return 0;}
